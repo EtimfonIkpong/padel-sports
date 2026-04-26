@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data - raw files (too large for git, use Git LFS or external storage)
+data/raw/**/*.json
+data/raw/**/*.jsonl
+
+# Credentials - NEVER commit these
+.env
+secrets.json
+reddit_credentials.json
+tiktok_credentials.json
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large processed files (host on Kaggle/HuggingFace instead)
+data/processed/*.parquet

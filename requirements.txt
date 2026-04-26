@@ -1,0 +1,25 @@
+# Scraping & data collection
+praw>=7.7.0          # Reddit API
+requests>=2.31.0     # HTTP requests
+beautifulsoup4>=4.12 # HTML parsing
+selenium>=4.15.0     # Dynamic page scraping (Quora/TikTok)
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.26.0
+tqdm>=4.66.0         # Progress bars
+
+# Sentiment analysis
+textblob>=0.17.1
+vaderSentiment>=3.3.2
+
+# Notebooks & visualization
+jupyter>=1.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Publishing
+kaggle>=1.5.16       # Kaggle API for dataset upload
+huggingface-hub>=0.19.0  # HuggingFace dataset upload
+datasets>=2.14.0
